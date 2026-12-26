@@ -21,7 +21,7 @@
   },
   "scripts": {
     "start": "node bin/google-flow-image-cli.mjs",
-    "test": "node --test test/*.test.mjs"
+    "test": "node --test"
   },
   "dependencies": {
     "playwright-core": "^1.52.0"
