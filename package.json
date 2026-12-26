@@ -1,0 +1,29 @@
+{
+  "name": "google-flow-image-cli",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "Local Chrome CDP CLI tool for generating and iteratively editing images via Google Flow (labs.google/fx/tools/flow) in strictly locked Image mode.",
+  "keywords": [
+    "google-flow",
+    "image-generation",
+    "playwright",
+    "cdp",
+    "cli",
+    "nano-banana",
+    "imagen"
+  ],
+  "bin": {
+    "google-flow-image-cli": "./bin/google-flow-image-cli.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node bin/google-flow-image-cli.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.52.0"
+  }
+}

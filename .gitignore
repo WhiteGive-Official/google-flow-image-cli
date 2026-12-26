@@ -1,0 +1,11 @@
+node_modules/
+generated_images/
+*.log
+*.meta.json
+.DS_Store
+Thumbs.db
+chrome-profile/
+session.json
+diagnose-*.png
+.env
+.env.*
